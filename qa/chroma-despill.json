@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "chroma_key": "#FF00FF",
+  "algorithm": "edge-local-chroma-spill-suppression",
+  "alpha_preserved": true,
+  "rejected_pixels": 0
+}
